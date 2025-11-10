@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="VENUS — професійний манікюрний салон. Якісні послуги манікюру, дизайну нігтів та SPA-процедур. Записуйтесь онлайн!">
+    <meta name="keywords" content="манікюр, гель-лак, дизайн нігтів, манікюрний салон, Київ">
+    <meta name="theme-color" content="#FF6B9D">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>VENUS — Манікюрний Салон</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700;800&family=Italiana&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <span class="logo-letter">V</span>
+                <span class="logo-letter">E</span>
+                <span class="logo-letter">N</span>
+                <span class="logo-letter">U</span>
+                <span class="logo-letter">S</span>
+            </div>
+            <div class="preloader-line">
+                <div class="preloader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-nav" id="mainNav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-v">V</span>
+                <span class="logo-text">ENUS</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Головна</a></li>
+                <li><a href="#services" class="nav-link">Послуги</a></li>
+                <li><a href="#portfolio" class="nav-link">Портфоліо</a></li>
+                <li><a href="#about" class="nav-link">Про нас</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Контакти</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="hero-gradient"></div>
+            <div class="hero-pattern"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-part-1">Манікюр</span>
+                    <span class="title-part-2">як</span>
+                    <span class="title-part-3">мистецтво</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Перетворюємо ваші руки на витвори мистецтва.<br>
+                    Професійний підхід, якісні матеріали, унікальні дизайни.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-main">Записатися</a>
+                    <a href="#portfolio" class="btn btn-outline">Портфоліо</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&h=1000&fit=crop&q=90" 
+                         srcset="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&h=500&fit=crop&q=90 400w,
+                                 https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&h=750&fit=crop&q=90 600w,
+                                 https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&h=1000&fit=crop&q=90 800w"
+                         sizes="(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 50vw, 40vw"
+                         alt="Манікюр" 
+                         class="hero-img"
+                         loading="lazy">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-intro">
+                <span class="section-label">Наші послуги</span>
+                <h2 class="section-title">Що ми пропонуємо</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-number">01</div>
+                    <div class="service-icon">💅</div>
+                    <h3 class="service-title">Класичний манікюр</h3>
+                    <p class="service-text">Традиційний підхід з обробкою кутикули та нанесенням лаку</p>
+                    <div class="service-footer">
+                        <span class="service-price">350₴</span>
+                        <span class="service-time">60 хв</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">02</div>
+                    <div class="service-icon">✨</div>
+                    <h3 class="service-title">Гель-лак</h3>
+                    <p class="service-text">Міцне покриття, що тримається до 3 тижнів без пошкоджень</p>
+                    <div class="service-footer">
+                        <span class="service-price">500₴</span>
+                        <span class="service-time">90 хв</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">03</div>
+                    <div class="service-icon">🎨</div>
+                    <h3 class="service-title">Дизайн нігтів</h3>
+                    <p class="service-text">Унікальні малюнки, стікери, блікінг та інші техніки</p>
+                    <div class="service-footer">
+                        <span class="service-price">200₴</span>
+                        <span class="service-time">+30 хв</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">04</div>
+                    <div class="service-icon">🌿</div>
+                    <h3 class="service-title">SPA-манікюр</h3>
+                    <p class="service-text">Розслаблююча процедура з пілінгом та масажем</p>
+                    <div class="service-footer">
+                        <span class="service-price">600₴</span>
+                        <span class="service-time">120 хв</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">05</div>
+                    <div class="service-icon">💎</div>
+                    <h3 class="service-title">Френч</h3>
+                    <p class="service-text">Класичний та сучасний французький манікюр</p>
+                    <div class="service-footer">
+                        <span class="service-price">450₴</span>
+                        <span class="service-time">75 хв</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">06</div>
+                    <div class="service-icon">🌟</div>
+                    <h3 class="service-title">Покриття з декором</h3>
+                    <p class="service-text">Стразы, перли, фольга та інші декоративні елементи</p>
+                    <div class="service-footer">
+                        <span class="service-price">300₴</span>
+                        <span class="service-time">+45 хв</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="portfolio-header">
+            <div class="container">
+                <span class="section-label">Портфоліо</span>
+                <h2 class="section-title">Наші роботи</h2>
+            </div>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <div class="portfolio-image">
+                    <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&h=800&fit=crop&q=90" 
+                         alt="Робота 1" 
+                         loading="lazy">
+                    <div class="portfolio-hover">
+                        <span class="portfolio-category">Гель-лак</span>
+                        <h3 class="portfolio-title">Класичний стиль</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image">
+                    <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=600&h=800&fit=crop&q=90" 
+                         alt="Робота 2" 
+                         loading="lazy">
+                    <div class="portfolio-hover">
+                        <span class="portfolio-category">Дизайн</span>
+                        <h3 class="portfolio-title">Артистичний</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image">
+                    <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600&h=800&fit=crop&q=90" 
+                         alt="Робота 3" 
+                         loading="lazy">
+                    <div class="portfolio-hover">
+                        <span class="portfolio-category">SPA</span>
+                        <h3 class="portfolio-title">Розслаблення</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image">
+                    <img src="https://images.unsplash.com/photo-1610992015732-97fced143e85?w=600&h=800&fit=crop&q=90" 
+                         alt="Робота 4" 
+                         loading="lazy">
+                    <div class="portfolio-hover">
+                        <span class="portfolio-category">Декор</span>
+                        <h3 class="portfolio-title">Розкіш</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&h=800&fit=crop&q=90" 
+                         alt="Робота 5" 
+                         loading="lazy">
+                    <div class="portfolio-hover">
+                        <span class="portfolio-category">Ексклюзив</span>
+                        <h3 class="portfolio-title">Унікальний</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image">
+                    <img src="https://images.unsplash.com/photo-1608889476561-6242cfdbf622?w=600&h=800&fit=crop&q=90" 
+                         alt="Робота 6" 
+                         loading="lazy">
+                    <div class="portfolio-hover">
+                        <span class="portfolio-category">Стразы</span>
+                        <h3 class="portfolio-title">Блиск</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-label">Про нас</span>
+                    <h2 class="section-title">VENUS</h2>
+                    <p class="about-description">
+                        Ми - команда професійних майстрів, які перетворюють манікюр на мистецтво. 
+                        Наша місія - зробити кожну клієнтку особливою та впевненою у своїй красі.
+                    </p>
+                    <p class="about-description">
+                        Використовуючи тільки якісні матеріали та сучасні технології, ми гарантуємо 
+                        результат, який перевершить ваші очікування.
+                    </p>
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <div class="stat-value" data-count="500">0</div>
+                            <div class="stat-label">Клієнтів</div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="stat-value" data-count="5">0</div>
+                            <div class="stat-label">Років</div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="stat-value" data-count="100">0</div>
+                            <div class="stat-label">% Якість</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=800&h=1000&fit=crop&q=90" 
+                             srcset="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=400&h=500&fit=crop&q=90 400w,
+                                     https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=600&h=750&fit=crop&q=90 600w,
+                                     https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=800&h=1000&fit=crop&q=90 800w"
+                             sizes="(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 50vw, 40vw"
+                             alt="Про нас" 
+                             loading="lazy">
+                        <div class="frame-decoration"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-label">Контакти</span>
+                    <h2 class="section-title">Зв'яжіться з нами</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-text">
+                                <h4>Телефон</h4>
+                                <p>+38 (050) 123-45-67</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-text">
+                                <h4>Адреса</h4>
+                                <p>м. Київ, вул. Хрещатик, 1</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🕒</div>
+                            <div class="contact-text">
+                                <h4>Години роботи</h4>
+                                <p>Пн-Нд: 10:00 - 20:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" required>
+                        <label for="name">Ім'я</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" required>
+                        <label for="phone">Телефон</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email">
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" required></textarea>
+                        <label for="message">Повідомлення</label>
+                    </div>
+                    <button type="submit" class="btn btn-main">Відправити</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-v">V</span>
+                    <span class="logo-text">ENUS</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Instagram</a>
+                    <a href="#" class="footer-link">Facebook</a>
+                    <a href="#" class="footer-link">Telegram</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 VENUS. Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
